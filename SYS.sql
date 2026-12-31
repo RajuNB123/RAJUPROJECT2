@@ -1,0 +1,1 @@
+alter user batch_2_8 IDENTIFIED BY system ACCOUNT UNLOCK;
